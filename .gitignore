@@ -1,0 +1,13 @@
+# local runtime data (SQLite database and WAL files)
+data/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# virtual environments and editors
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
